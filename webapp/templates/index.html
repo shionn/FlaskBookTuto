@@ -1,0 +1,21 @@
+{% extends "template.html" %}
+
+{% block content %}
+<table>
+	<thead>
+		<tr>
+			<th>Nom</th>
+			<th>#</th>
+		</tr>
+	</thead>
+	<tbody>
+		{% for book in books %}
+		<tr>
+			<td>{{book.name}}</td>
+			<!-- noter l'ajout de l'id -->
+			<td><a href="{{ url_for('removeBook', id = book.id)}}">Supprimer</a></td>
+		</tr>
+		{% endfor %}
+	</tbody>
+</table>
+{% endblock %}

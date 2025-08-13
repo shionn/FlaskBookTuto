@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html color-mode="user">
+
+<head>
+	<meta charset="utf-8">
+	<title>Flask webapp exemple by shionn</title>
+	<link rel="stylesheet" href="/static/mvp.css" />
+	<link rel="icon" href="/static/favicon.ico" type="image/x-icon">
+	<link rel="shortcut icon" href="/static/favicon.ico" type="image/x-icon">
+</head>
+
+<!-- test -->
+
+<body>
+	<header>
+		<nav>
+			<a href="/"><img src="/static/favicon.ico"></a>
+			<ul>
+				<li><a href="/">Livres</a></li>
+				<li><a href="/add">Ajouter</a></li>
+			</ul>
+		</nav>
+	</header>
+	<main>
+		{% block content %}{% endblock %}
+	</main>
+	<footer>
+		<hr>
+	</footer>
+</body>
